@@ -49,6 +49,6 @@ client.loop_forever()
 ```
 
 ## Java (Android)
->아래 링크를 참고하여 테스트 진행
+>아래 링크를 참고하여 테스트 진행<br />
 >https://wildanmsyah.wordpress.com/2017/05/11/mqtt-android-client-tutorial/
 
